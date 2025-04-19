@@ -31,7 +31,15 @@ migrate_working_dir/
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
-/build/
+# Ignore all build output except for web
+/build/*
+!/build/web
+/build/web/*
+!/build/web/index.html
+!/build/web/flutter.js
+!/build/web/main.dart.js
+!/build/web/assets/
+
 
 # Symbolication related
 app.*.symbols
