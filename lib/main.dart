@@ -85,7 +85,6 @@ class DashboardScreen extends StatelessWidget {
             return _buildDashboardItem(
               items[index],
               onPressed: () {
-                // Customize navigation based on the item
                 if (items[index].title == 'Claim Intimation') {
                   Get.to(() => ClaimIntimationScreen(),
                       transition: Transition.rightToLeft);
