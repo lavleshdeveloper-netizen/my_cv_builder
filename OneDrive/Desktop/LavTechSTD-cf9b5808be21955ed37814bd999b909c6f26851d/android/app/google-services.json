@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "33972016222",
+    "project_id": "lavelsh-website",
+    "storage_bucket": "lavelsh-website.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33972016222:android:fcf831adf4c837a27c10cf",
+        "android_client_info": {
+          "package_name": "com.example.lavlesh_portfolio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxfHXiU_msErtOB7z7GPlnEakPqHiINbQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

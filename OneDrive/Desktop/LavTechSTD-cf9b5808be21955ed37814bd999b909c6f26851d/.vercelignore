@@ -1,0 +1,9 @@
+# Only exclude non-web files
+/android
+/ios
+/linux
+/macos
+/windows
+*.iml
+.idea
+.dart_tool
