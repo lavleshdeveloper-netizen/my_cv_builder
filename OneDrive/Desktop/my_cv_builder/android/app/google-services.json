@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "706491812082",
+    "project_id": "resume-builder-a86be",
+    "storage_bucket": "resume-builder-a86be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:706491812082:android:0a7f739c41d3ce242aa86b",
+        "android_client_info": {
+          "package_name": "com.lavlesh.resume_builder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeHaedi70s96DOb3fZZS-a5_zQeu3atYY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
